@@ -3,7 +3,7 @@
 2. Set up meet-up event. Suggested text:
 
 ```
-
+(to be completed)
 ```
 
 ## Preparation on the day
