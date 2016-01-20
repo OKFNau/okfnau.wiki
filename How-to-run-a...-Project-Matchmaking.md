@@ -3,7 +3,9 @@
 2. Set up meet-up event. Suggested text:
 
 ```
-(to be completed)
+Looking for a project to hack on? Have a project and need help? Project Matchmaking is a fun event where we try to find connections between the skills you have and the people who need them. Come and 
+
+(To be completed)
 ```
 
 ## Preparation on the day
