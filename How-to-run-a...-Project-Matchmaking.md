@@ -22,6 +22,6 @@ Designate a **host**, **caterer** and a **scribe**.
 - Something that they need help with. For instance, "I'm looking for a Python programmer" or "I need data about car accidents" or even "I'm looking for a project to work on".
 3. **Scribe** writes name, skill and needs.
 4. When all done, **host** points out any obvious connections, briefly summarises the results, then invites people to mingle to form matches.
-5. Serve food 20-30 minutes later.
+5. **Caterer**: Serve food 20-30 minutes later.
 
 ## Follow up
