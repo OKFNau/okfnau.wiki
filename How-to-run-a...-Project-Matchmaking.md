@@ -7,11 +7,13 @@
 ```
 
 ## Preparation on the day
-1. Buy food and drinks. Substantial snacks (eg, dumplings) recommended.
-2. Put butcher's paper out the front with markers. Set up columns: "Name | Skill | Needs"
+Designate a **host**, **caterer** and a **scribe**.
+
+
+1. **Caterer**: Buy food and drinks. Substantial snacks (eg, dumplings) recommended.
+2. **Scribe**: Put butcher's paper out the front with markers. Set up columns: "Name | Skill | Needs"
 
 ## Event structure
-Designate a **host** and a **scribe**.
 
 1. **Host** welcomes everyone and introduces concept, then starts the ball rolling. Keep things moving!
 2. Each person says:
