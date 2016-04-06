@@ -31,7 +31,16 @@ Set up tables to seat groups of 4-6. Place materials on a central table so parti
 # Session plan
 
 - Intro: ** Host** explains the activity, the rules, code of conduct etc etc. A broad audience may not be familiar with data visualisation so thoroughly explain what it is.
-- Warm up activity: 
+- Warm up activity:
+-- Get people to split up into different parts of room according to criteria like "everyone who works in government/private sector/education", or "born in Melbourne/Australia/overseas" etc.
+-- First data vis: get everyone to line up in order of age, length of name, etc (hold up fingers in length?)
+-- Designate the centre of the room as where we are now, then get everyone to go and stand "where they were born/currently live etc". They have to discuss and agree on scale, orientation etc.
+-- Give groups tiny datasets like "last 3 football scores" or "last 5 two-party preferred poll results" to visualise. Each on a piece of paper/card. They can't make line charts or bar charts, but could use facial expressions, postures etc.
+
+-At the end of this activity participants will:
+--Have moved physically around the room and started talking to each other
+--Accepted that data exploration can be quick and messy
+--Have got away from the idea the column graphs and pie charts are the only way to represent data
 
 - Present the datasets
 - Start playing
