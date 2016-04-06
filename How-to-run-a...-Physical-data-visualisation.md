@@ -6,7 +6,7 @@ A physical data visualisation gets participants exploring datasets with physical
 
 ## Prepare datasets
 
-**Data wrangler** prepares 3-10 datasets. Each is printed out, generally in spreadsheet form. A good dataset is:
+**Data wrangler** prepares 3-4 datasets. Each is printed out, generally in spreadsheet form. A good dataset is:
 - small enough that any activity can be easily done by hand
 - simple enough that calculators are not needed
 - interesting
@@ -16,6 +16,8 @@ Possible datasets:
 - trees (aggregate stats)
 - pet registrations
 - https://github.com/FloHu/VizBi-HUB
+
+Print out 4 copies of each. Each group will only do one dataset.
 
 ## Get data vis inspiration materials
 
@@ -30,8 +32,10 @@ Set up tables to seat groups of 4-6. Place materials on a central table so parti
 
 # Session plan
 
-- Intro: **Host** explains the activity, the rules, code of conduct etc etc. A broad audience may not be familiar with data visualisation so thoroughly explain what it is.
-- Warm up activity:
+## Intro
+Intro: **Host** explains the activity, the rules, code of conduct etc etc. A broad audience may not be familiar with data visualisation so thoroughly explain what it is.
+
+## Warm up activity
   - Get people to split up into different parts of room according to criteria like "everyone who works in government/private sector/education", or "born in Melbourne/Australia/overseas" etc.
   - First data vis: get everyone to line up in order of age, length of name, etc (hold up fingers in length?)
   - Designate the centre of the room as where we are now, then get everyone to go and stand "where they were born/currently live etc". They have to discuss and agree on scale, orientation etc.
@@ -42,8 +46,21 @@ Set up tables to seat groups of 4-6. Place materials on a central table so parti
  - Accepted that data exploration can be quick and messy
  - Have got away from the idea the column graphs and pie charts are the only way to represent data
 
-- Present the datasets
-- Start playing
+## Present the datasets
+
+Participants divide into groups of 4-6.
+
+**Host** explains each of the candidate datasets.
+
+Each group has 2 minutes to decide which dataset they want to work on. **Host** hands out the chosen dataset to each team.
+
+*Don't allow people to spend too long choosing.*
+
+## Start playing
+
+ They should spend up to 10 minutes choosing a dataset to work on. **Facilitators** are on hand to help steer them towards progress, possibly giving them suggestions. Prod them to make sure they're not making bar charts. 
+
+
 - Present work in progress
 - Present final result
 - Final propaganda
