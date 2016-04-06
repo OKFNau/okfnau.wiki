@@ -30,7 +30,7 @@ Set up tables to seat groups of 4-6. Place materials on a central table so parti
 
 # Session plan
 
-- Intro: ** Host** explains the activity, the rules, code of conduct etc etc. A broad audience may not be familiar with data visualisation so thoroughly explain what it is.
+- Intro: **Host** explains the activity, the rules, code of conduct etc etc. A broad audience may not be familiar with data visualisation so thoroughly explain what it is.
 - Warm up activity:
 -- Get people to split up into different parts of room according to criteria like "everyone who works in government/private sector/education", or "born in Melbourne/Australia/overseas" etc.
 -- First data vis: get everyone to line up in order of age, length of name, etc (hold up fingers in length?)
