@@ -37,10 +37,10 @@ Set up tables to seat groups of 4-6. Place materials on a central table so parti
   - Designate the centre of the room as where we are now, then get everyone to go and stand "where they were born/currently live etc". They have to discuss and agree on scale, orientation etc.
   - Give groups tiny datasets like "last 3 football scores" or "last 5 two-party preferred poll results" to visualise. Each on a piece of paper/card. They can't make line charts or bar charts, but could use facial expressions, postures etc.
 
--At the end of this activity participants will:
---Have moved physically around the room and started talking to each other
---Accepted that data exploration can be quick and messy
---Have got away from the idea the column graphs and pie charts are the only way to represent data
+- At the end of this activity participants will:
+ - Have moved physically around the room and started talking to each other
+ - Accepted that data exploration can be quick and messy
+ - Have got away from the idea the column graphs and pie charts are the only way to represent data
 
 - Present the datasets
 - Start playing
