@@ -1,3 +1,7 @@
+# Overview
+
+A physical data visualisation gets participants exploring datasets with physical materials. Instead of bar charts and graphs, they might make a model of a hybrid animal out of cardboard, create mini trees out of plasticine etc.
+
 # Before
 
 ## Prepare datasets
@@ -18,7 +22,7 @@ Possible datasets:
 ## Shopping for materials
 
 Materials:
-- balloons, blue tack, cardboard, pipe cleaners, markers, paper, plasticine
+- balloons, blue tack, cardboard, pipe cleaners, markers, paper, plasticine, string 
 
 # On the day
 
@@ -26,8 +30,9 @@ Set up tables to seat groups of 4-6. Place materials on a central table so parti
 
 # Session plan
 
-- Intro
-- Warm up activity
+- Intro: ** Host** explains the activity, the rules, code of conduct etc etc. A broad audience may not be familiar with data visualisation so thoroughly explain what it is.
+- Warm up activity: 
+
 - Present the datasets
 - Start playing
 - Present work in progress
