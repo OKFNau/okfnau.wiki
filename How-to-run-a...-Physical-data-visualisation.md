@@ -58,7 +58,7 @@ Each group has 2 minutes to decide which dataset they want to work on. **Host** 
 
 ## Start playing
 
- They should spend up to 10 minutes choosing a dataset to work on. **Facilitators** are on hand to help steer them towards progress, possibly giving them suggestions. Prod them to make sure they're not making bar charts. 
+**Facilitators** are on hand to help steer them towards progress, possibly giving them suggestions. Prod them to make sure they're not making bar charts. 
 
 
 - Present work in progress
