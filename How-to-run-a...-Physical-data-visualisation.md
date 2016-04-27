@@ -17,8 +17,9 @@ Possible datasets:
 - pet registrations
 - https://github.com/FloHu/VizBi-HUB
 
-Print out 4 copies of each. Each group will only do one dataset.
+Print out 4 copies of each. Each group will only do one dataset. They will often work on some subset of the dataset (eg, there might be 200 pubs but they pick out the ones that are on Lygon St)
 
+[Dataset spreadsheet](https://docs.google.com/spreadsheets/d/1BEPBvV9tU6ixbNmIvsMrOAx_dg5GYzU2u465DpZrXIU/edit#gid=1812930797).
 ## Get data vis inspiration materials
 
 ## Shopping for materials
