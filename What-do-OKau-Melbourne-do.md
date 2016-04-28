@@ -1,4 +1,4 @@
-= OKau Melbourne Meetup summary =
+# OKau Melbourne Meetup summary
 
 Generally, we deal with openness and transparency of all kinds: open
 knowledge/data/government/software/hardware/journalism/science etc. We create a
