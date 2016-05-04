@@ -25,7 +25,19 @@ Print out 4 copies of each. Each group will only do one dataset. They will often
 ## Shopping for materials
 
 Materials:
-- balloons, blue tack, cardboard, pipe cleaners, markers, paper, plasticine, string 
+* balloons
+* blue tack
+* cardboard
+* pipe cleaners
+* markers
+* paper
+* plasticine
+* string
+* highlighters
+* coloured popsicle sticks
+* sticky tape
+* straws
+* scissors
 
 # On the day
 
