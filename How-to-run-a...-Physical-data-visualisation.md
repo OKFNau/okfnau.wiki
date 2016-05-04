@@ -80,9 +80,6 @@ Each group has 2 minutes to decide which dataset they want to work on. **Host** 
 
 ## Vague schedule
 
-schedule
---------
-
 * 5-10 minutes: waiting to start
 * 5-10 minutes: explaining process
 * 10 minutes: warm-up
