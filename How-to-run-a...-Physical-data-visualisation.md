@@ -77,3 +77,23 @@ Each group has 2 minutes to decide which dataset they want to work on. **Host** 
 - Present work in progress
 - Present final result
 - Final propaganda
+
+## Vague schedule
+
+schedule
+--------
+
+* 5-10 minutes: waiting to start
+* 5-10 minutes: explaining process
+* 10 minutes: warm-up
+* 10 minutes: presenting data sets
+* 3 minutes: teams choosing data hand out data sets and equipment
+* 25 minutes: playing with visualisation
+* 10 minutes: check-in for status update
+  * which parts of the data set are you representing?
+  * what materials are you using?
+  * how are you representing each data characteristic?
+  * what story is your visualisation telling?
+* 15 minutes: playing with visualisation
+* 5 minutes: wrap up playing
+* 15 minutes: presentation
